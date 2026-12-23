@@ -99,7 +99,7 @@ def main():
         f"# {title or 'Claude セッション'}",
         "",
     ]
-    body = "\n".join(front) + "\n".join(parts)
+    body = "\n".join(front) + "\n" + "\n".join(parts)
     if os.path.exists(out) and open(out, encoding="utf-8").read() == body:
         return
     with open(out, "w", encoding="utf-8") as f:
